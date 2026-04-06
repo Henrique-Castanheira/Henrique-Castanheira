@@ -43,9 +43,6 @@ Atualmente estou desenvolvendo projetos próprios para aprimorar minhas habilida
 
 # 📂 Projetos em desenvolvimento
 
-📊 **Simulador de Investimentos**  
-Projeto em Java que simula crescimento de investimentos e avalia fundos imobiliários.
-
 💰 **Sistema de cálculo de comissões**  
 Aplicação web para calcular comissões de vendedores com base em metas e faixas de faturamento.
 
